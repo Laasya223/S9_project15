@@ -1,0 +1,98 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  color: #2c3e50;
+}
+
+/* ===== CONTAINER CENTERING ===== */
+.container {
+  padding-top: 40px;
+}
+
+/* ===== CARD DESIGN ===== */
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+  font-weight: 600;
+  color: #1f2d3d;
+}
+
+/* ===== INPUT FIELDS ===== */
+input.form-control {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #dcdfe6;
+}
+
+input.form-control:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 0 2px rgba(78, 115, 223, 0.15);
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  border-radius: 8px !important;
+  padding: 8px 20px !important;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #4e73df !important;
+  border: none !important;
+}
+
+.btn-primary:hover {
+  background-color: #2e59d9 !important;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #1f2d3d !important;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ===== TABLE (Admin Dashboard) ===== */
+.table {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead {
+  background-color: #4e73df;
+  color: white;
+}
+
+.table tbody tr:hover {
+  background-color: #f2f4f8;
+}
+
+/* ===== LINKS ===== */
+a {
+  text-decoration: none;
+  color: #4e73df;
+}
+
+a:hover {
+  color: #2e59d9;
+}
